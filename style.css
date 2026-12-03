@@ -35,7 +35,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section-shell { width: min(1180px, calc(100% - 64px)); margin: auto; }
 .hero { min-height: 690px; padding-top: 105px; padding-bottom: 110px; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 40px; position: relative; }
 
-/* Hero background — soft sage green */
+/* Hero background */
 .hero {
   isolation: isolate;
 }
@@ -51,9 +51,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
   transform: translateX(-50%);
   background: linear-gradient(
     135deg,
-    #e4ecdf 0%,
-    #edf1e8 60%,
-    #f3eee9 100%
+    #ffe6a9 0%,
+    #6f1e18 60%,
+    #800200 100%
   );
 }
 
