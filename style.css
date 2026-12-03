@@ -977,167 +977,289 @@ body.cursor-hover .cursor-outline {
   filter: sepia(.15);
 }
 
-/* ===== FINAL PALETTE FIX: REMOVE ALL SAGE/GREEN ===== */
-/* Main page and section backgrounds */
+
+/* ===== BOLD RED BACKGROUND — FINAL OVERRIDE ===== */
+:root {
+  --cream: #800200;
+  --paper: #ffe6a9;
+  --ink: #ffe6a9;
+  --muted: #dcc8ae;
+  --sage: #6f1e18;
+  --sage-deep: #ffe6a9;
+  --pink: #dcc8ae;
+  --lavender: #ffe6a9;
+  --blue: #dcc8ae;
+  --line: rgba(255, 230, 169, .28);
+}
+
+/* Make the page itself bold red, not beige */
+html,
 body {
-  background: #ffe6a9 !important;
-  color: #6f1e18 !important;
+  background: #800200 !important;
+  color: #ffe6a9 !important;
 }
 
-.site-header {
-  background: rgba(255, 230, 169, .96) !important;
-}
-
-.hero::before {
-  background: linear-gradient(135deg, #ffe6a9 0%, #fff0c9 58%, #dcc8ae 100%) !important;
-}
-
+/* Strong red section backgrounds throughout */
+.hero::before,
 .hero-dribbble,
-.hero-dribbble::before {
-  background: #fff8e8 !important;
-}
-
+.hero-dribbble::before,
 .intro-band,
-.work-section {
-  background: #dcc8ae !important;
-}
-
 .expertise-section,
-.hero-showcase .showcase-bottom {
-  background: #fff8e8 !important;
-}
-
+.work-section,
 .education-section {
-  background: #ffe6a9 !important;
-}
-
-.contact-section {
-  background: #6f1e18 !important;
-}
-
-/* Cards and project visuals */
-.sage-card,
-.blue-card,
-.pink-card,
-.lavender-card {
-  background: #dcc8ae !important;
-}
-
-.visual-sage,
-.visual-pink,
-.visual-blue {
-  background: #ffe6a9 !important;
-}
-
-.art-sun {
-  background: linear-gradient(145deg, #ffe6a9, #dcc8ae) !important;
-}
-
-.art-card,
-.floating-note,
-.infra-card {
-  background: #fff8e8 !important;
-}
-
-.hero-showcase {
   background: #800200 !important;
 }
 
-.showcase-top {
-  background: #6f1e18 !important;
+.hero::before {
+  background: linear-gradient(135deg, #6f1e18 0%, #800200 55%, #a00000 100%) !important;
 }
 
-.showcase-bottom {
-  background: #fff8e8 !important;
+/* Header and footer stay in the same bold-red family */
+.site-header {
+  background: rgba(111, 30, 24, .97) !important;
+  border-color: rgba(255, 230, 169, .24) !important;
+}
+.site-footer {
+  color: #ffe6a9 !important;
 }
 
-.showcase-sticker {
-  background: #ffe6a9 !important;
-}
-
-/* Replace remaining sage-green accents and text */
-.brand span,
-.nav-links a:hover,
-.text-link:hover,
-h1 em,
-h2 em,
-.hero-dribbble h1 em,
-.intro-statement span,
-.gpa strong,
-.asset-visual span:nth-child(2),
-.asset-visual i,
-.card-symbol,
+/* Gold typography for contrast on red */
+h1, h2, h3,
+.hero h1,
+.hero-dribbble h1,
+.intro-statement,
+.about-details,
+.section-subtitle,
+.hero-lead,
+.hero-points,
+.timeline-body ul,
+.work-info > p:not(.eyebrow),
+.education-content > p:not(.eyebrow),
+.nav-links,
+.brand,
+.eyebrow,
 .timeline-date,
 .mini-facts span,
-.cursor-dot,
-.trail-flower.pink,
-.trail-flower.lavender {
-  color: #800200 !important;
+.mini-facts strong,
+.mini-facts small,
+.contact-inner h2,
+.contact-lead,
+.contact-meta,
+.site-footer {
+  color: #ffe6a9 !important;
+}
+h1 em, h2 em,
+.hero-dribbble h1 em,
+.intro-statement span {
+  color: #dcc8ae !important;
 }
 
-.eyebrow,
-.status-dot,
-.node,
+/* Navigation */
+.nav-links a:hover,
+.text-link:hover,
+.brand span {
+  color: #dcc8ae !important;
+}
+.nav-contact {
+  color: #ffe6a9 !important;
+  border-color: rgba(255, 230, 169, .5) !important;
+}
+
+/* Keep cards and content panels light so text remains readable */
+.sage-card,
+.blue-card,
+.pink-card,
+.lavender-card,
+.visual-sage,
+.visual-pink,
+.visual-blue,
+.art-card,
+.floating-note,
+.showcase-bottom,
+.infra-card,
+.showcase-sticker {
+  background: #ffe6a9 !important;
+  color: #6f1e18 !important;
+  border-color: #dcc8ae !important;
+}
+.expertise-card h3,
+.expertise-card p,
+.card-index,
+.work-info h3,
+.work-info > p:not(.eyebrow),
 .art-card-label,
 .floating-note,
+.showcase-caption strong,
+.infra-card strong,
+.infra-card small {
+  color: #6f1e18 !important;
+}
+.card-symbol,
 .showcase-caption span {
   color: #800200 !important;
 }
 
-.status-dot {
-  background: #800200 !important;
-  box-shadow: 0 0 0 4px rgba(128, 2, 0, .12) !important;
+/* Hero showcase: bold red frame with warm light panels */
+.hero-showcase {
+  background: #6f1e18 !important;
+  box-shadow: 0 25px 65px rgba(0, 0, 0, .22) !important;
+}
+.showcase-top,
+.showcase-window {
+  background-color: #6f1e18 !important;
+}
+.showcase-sticker {
+  background: #ffe6a9 !important;
+  color: #6f1e18 !important;
 }
 
+/* Decorative elements */
+.art-sun {
+  background: linear-gradient(145deg, #dcc8ae, #ffe6a9) !important;
+}
+.art-orbit {
+  border-color: rgba(255, 230, 169, .55) !important;
+}
 .node {
-  background: #800200 !important;
+  background: #ffe6a9 !important;
+}
+.node-b, .node-c, .node-d {
+  background: #dcc8ae !important;
+}
+.network-line {
+  background: #dcc8ae !important;
+}
+.status-dot {
+  background: #ffe6a9 !important;
+  box-shadow: 0 0 0 4px rgba(255, 230, 169, .2) !important;
 }
 
-.node-b,
-.node-c,
-.node-d {
+/* Buttons */
+.button-dark {
+  background: #ffe6a9 !important;
+  color: #800200 !important;
+}
+.button-dark:hover {
   background: #dcc8ae !important;
 }
 
-.network-line {
-  background: #a77d60 !important;
-}
-
-.art-orbit {
-  border-color: rgba(111, 30, 24, .3) !important;
-}
-
-.art-card-label,
-.nav-links,
-.hero-points,
-.hero-lead,
-.about-details,
-.work-info > p:not(.eyebrow),
-.expertise-card p,
-.timeline-body ul,
-.education-content > p:not(.eyebrow) {
-  color: #806458 !important;
-}
-
-.button-dark {
+/* Contact remains a deeper red with gold text */
+.contact-section {
   background: #6f1e18 !important;
+}
+.contact-inner h2,
+.contact-lead,
+.contact-meta,
+.contact-email {
   color: #ffe6a9 !important;
 }
-
-.button-dark:hover {
-  background: #800200 !important;
-}
-
-.site-footer {
-  color: #806458 !important;
-}
-
-.site-footer i,
 .contact-inner h2 em,
-.contact-email span {
+.contact-email span,
+.contact-flower {
   color: #dcc8ae !important;
 }
 
-.butterfly {
-  filter: sepia(.35) saturate(.8) !important;
+/* Timeline and section dividers */
+.timeline,
+.work-list,
+.cert-list,
+.mini-facts,
+.coursework {
+  border-color: rgba(255, 230, 169, .35) !important;
 }
+.timeline-item,
+.work-item,
+.cert-list div {
+  border-color: rgba(255, 230, 169, .28) !important;
+}
+.tech-line {
+  background: #ffe6a9 !important;
+  color: #6f1e18 !important;
+}
+.tech-line strong {
+  color: #800200 !important;
+}
+
+/* Cursor accents */
+.cursor-dot {
+  background: #ffe6a9 !important;
+}
+.cursor-outline {
+  border-color: #ffe6a9 !important;
+}
+body.cursor-hover .cursor-outline {
+  background: rgba(255, 230, 169, .15) !important;
+}
+.trail-flower.pink,
+.trail-flower.lavender,
+.trail-flower.light-pink {
+  color: #ffe6a9 !important;
+}
+
+/* ===== VISUAL DIRECTION: BOLD BURGUNDY + BUTTER YELLOW ===== */
+html, body { background: #800200 !important; }
+.site-header { background: rgba(111, 30, 24, .97) !important; }
+
+/* Hero: dominant wine-red panel */
+.hero, .hero-dribbble, .hero-dribbble::before {
+  background: #6f1e18 !important;
+}
+.hero::before {
+  background: linear-gradient(135deg, #6f1e18 0%, #800200 100%) !important;
+}
+
+/* Alternate bold red and buttery-yellow content bands */
+.intro-band, .work-section {
+  background: #ffe6a9 !important;
+}
+.expertise-section, .education-section {
+  background: #800200 !important;
+}
+.contact-section {
+  background: #6f1e18 !important;
+}
+
+/* Dark-red text on yellow sections */
+.intro-band, .work-section,
+.intro-band h1, .intro-band h2, .intro-band h3,
+.intro-band p, .intro-band li, .intro-band span,
+.work-section h1, .work-section h2, .work-section h3,
+.work-section p, .work-section li, .work-section span,
+.work-info, .work-info h3, .work-info p,
+.about-details, .about-details strong {
+  color: #6f1e18 !important;
+}
+.intro-band .eyebrow, .work-section .eyebrow,
+.intro-band em, .work-section em {
+  color: #800200 !important;
+}
+
+/* Gold text on red sections */
+.expertise-section, .education-section, .contact-section,
+.expertise-section h1, .expertise-section h2, .expertise-section h3,
+.expertise-section p, .expertise-section li,
+.education-section h1, .education-section h2, .education-section h3,
+.education-section p, .education-section li,
+.contact-section h1, .contact-section h2, .contact-section h3,
+.contact-section p, .contact-section li,
+.contact-section a {
+  color: #ffe6a9 !important;
+}
+
+/* Light cards against the red bands, like the reference */
+.expertise-card, .sage-card, .pink-card, .blue-card, .lavender-card,
+.education-card, .timeline-card, .work-card {
+  background: #ffe6a9 !important;
+  color: #6f1e18 !important;
+  border-color: #dcc8ae !important;
+}
+.expertise-card h3, .expertise-card p,
+.education-card h3, .education-card p,
+.timeline-card h3, .timeline-card p {
+  color: #6f1e18 !important;
+}
+
+/* Keep red showcase panels bold; gold details provide contrast */
+.hero-showcase { background: #800200 !important; }
+.showcase-top, .showcase-window { background: #6f1e18 !important; }
+.showcase-bottom, .showcase-sticker { background: #ffe6a9 !important; color: #6f1e18 !important; }
