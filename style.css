@@ -976,3 +976,168 @@ body.cursor-hover .cursor-outline {
 .butterfly {
   filter: sepia(.15);
 }
+
+/* ===== FINAL PALETTE FIX: REMOVE ALL SAGE/GREEN ===== */
+/* Main page and section backgrounds */
+body {
+  background: #ffe6a9 !important;
+  color: #6f1e18 !important;
+}
+
+.site-header {
+  background: rgba(255, 230, 169, .96) !important;
+}
+
+.hero::before {
+  background: linear-gradient(135deg, #ffe6a9 0%, #fff0c9 58%, #dcc8ae 100%) !important;
+}
+
+.hero-dribbble,
+.hero-dribbble::before {
+  background: #fff8e8 !important;
+}
+
+.intro-band,
+.work-section {
+  background: #dcc8ae !important;
+}
+
+.expertise-section,
+.hero-showcase .showcase-bottom {
+  background: #fff8e8 !important;
+}
+
+.education-section {
+  background: #ffe6a9 !important;
+}
+
+.contact-section {
+  background: #6f1e18 !important;
+}
+
+/* Cards and project visuals */
+.sage-card,
+.blue-card,
+.pink-card,
+.lavender-card {
+  background: #dcc8ae !important;
+}
+
+.visual-sage,
+.visual-pink,
+.visual-blue {
+  background: #ffe6a9 !important;
+}
+
+.art-sun {
+  background: linear-gradient(145deg, #ffe6a9, #dcc8ae) !important;
+}
+
+.art-card,
+.floating-note,
+.infra-card {
+  background: #fff8e8 !important;
+}
+
+.hero-showcase {
+  background: #800200 !important;
+}
+
+.showcase-top {
+  background: #6f1e18 !important;
+}
+
+.showcase-bottom {
+  background: #fff8e8 !important;
+}
+
+.showcase-sticker {
+  background: #ffe6a9 !important;
+}
+
+/* Replace remaining sage-green accents and text */
+.brand span,
+.nav-links a:hover,
+.text-link:hover,
+h1 em,
+h2 em,
+.hero-dribbble h1 em,
+.intro-statement span,
+.gpa strong,
+.asset-visual span:nth-child(2),
+.asset-visual i,
+.card-symbol,
+.timeline-date,
+.mini-facts span,
+.cursor-dot,
+.trail-flower.pink,
+.trail-flower.lavender {
+  color: #800200 !important;
+}
+
+.eyebrow,
+.status-dot,
+.node,
+.art-card-label,
+.floating-note,
+.showcase-caption span {
+  color: #800200 !important;
+}
+
+.status-dot {
+  background: #800200 !important;
+  box-shadow: 0 0 0 4px rgba(128, 2, 0, .12) !important;
+}
+
+.node {
+  background: #800200 !important;
+}
+
+.node-b,
+.node-c,
+.node-d {
+  background: #dcc8ae !important;
+}
+
+.network-line {
+  background: #a77d60 !important;
+}
+
+.art-orbit {
+  border-color: rgba(111, 30, 24, .3) !important;
+}
+
+.art-card-label,
+.nav-links,
+.hero-points,
+.hero-lead,
+.about-details,
+.work-info > p:not(.eyebrow),
+.expertise-card p,
+.timeline-body ul,
+.education-content > p:not(.eyebrow) {
+  color: #806458 !important;
+}
+
+.button-dark {
+  background: #6f1e18 !important;
+  color: #ffe6a9 !important;
+}
+
+.button-dark:hover {
+  background: #800200 !important;
+}
+
+.site-footer {
+  color: #806458 !important;
+}
+
+.site-footer i,
+.contact-inner h2 em,
+.contact-email span {
+  color: #dcc8ae !important;
+}
+
+.butterfly {
+  filter: sepia(.35) saturate(.8) !important;
+}
